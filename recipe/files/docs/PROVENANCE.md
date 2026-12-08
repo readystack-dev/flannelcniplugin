@@ -1,4 +1,4 @@
-# Provenance — flannel CNI plugin (`v1.9.1-flannel3-CE-ubuntu24.04-r4`)
+# Provenance — flannel CNI plugin (`v1.9.1-flannel3-CE-ubuntu24.04-r5`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -13,18 +13,18 @@ Every item below is copied from a record in this archive; the record is named in
 
 - Method: `source-rebuild-go`; base image `scratch + a chiselled Ubuntu 24.04 runtime (vendored/chisel/slices.txt, packages.tsv)`
 - Compiled with `--network=none` from vendored source, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
-- SOURCE_DATE_EPOCH: `1795161042` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1796190668` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r4` — index digest `sha256:73b0caff72ac84cf7a1893b68e662c7909e11e32075df04fe6041eae9ea89f34` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:807fdbc72a55061ba38364d8fd0df87e25fdb0349ae36d84782672ca88a5e6fe` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r5` — index digest `sha256:3bcaf6b563b8575c2a2666ebf9be1b480be317ceec8644b8ee8bc05c5cf69ff3` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:40b2bfb969a10387953eb726cddedaad0c2f177e2270097a9039ba5920fa5dac` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r4`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r5`
 
 ## Pinned inputs, and why
 
@@ -32,5 +32,5 @@ Every item below is copied from a record in this archive; the record is named in
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r4.trail.json`, published beside this archive and signed with the release key (`ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r4.trail.json.sigstore`), and readable at https://readystack.dev/products/flannelcniplugin/trail/v1.9.1-flannel3-CE-ubuntu24.04-r4.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r5.trail.json`, published beside this archive and signed with the release key (`ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r5.trail.json.sigstore`), and readable at https://readystack.dev/products/flannelcniplugin/trail/v1.9.1-flannel3-CE-ubuntu24.04-r5.
 

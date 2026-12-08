@@ -1,14 +1,16 @@
-# Build kit for `readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r4`
+# Build kit for `readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r5`
 
-This archive rebuilds the linux/amd64 image `readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r4` from its own contents, with the network off, and checks the result against the image digest ReadyStack published, `sha256:807fdbc72a55061ba38364d8fd0df87e25fdb0349ae36d84782672ca88a5e6fe` (also in `TARGET_DIGEST.txt`). It holds everything the build needs, not the image itself.
+This archive rebuilds the linux/amd64 image `readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r5` from its own contents, with the network off, and checks the result against the image digest ReadyStack published, `sha256:40b2bfb969a10387953eb726cddedaad0c2f177e2270097a9039ba5920fa5dac` (also in `TARGET_DIGEST.txt`). It holds everything the build needs, not the image itself.
+
+Every release of this kit, its recipe and its defect issues are published at https://github.com/readystack-dev/flannelcniplugin; the product page is https://readystack.dev/products/flannelcniplugin.
 
 ## Rebuild it
 
 You need linux/amd64 Docker with `buildx` 0.30 or later, `jq` and `tar` (docs/REBUILD.md lists the rest, if any, and the hardware ReadyStack used).
 
 ```
-tar -xpzf ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r4.tar.gz    # -p keeps each file's mode
-cd v1.9.1-flannel3-CE-ubuntu24.04-r4
+tar -xpzf ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r5.tar.gz    # -p keeps each file's mode
+cd v1.9.1-flannel3-CE-ubuntu24.04-r5
 ./BUILD_OFFLINE.sh            # builds with the network off, from this archive alone
 ./VERIFY_OFFLINE.sh           # compares the rebuilt digest with the published one, then checks the image
 ```
@@ -23,8 +25,8 @@ ReadyStack signs this archive's `rebuild.json` with its release key once the fin
 
 ```
 curl -fsSLo ../cosign.pub https://readystack.dev/keys/cosign.pub
-curl -fsSLo ../ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r4.rebuild.json.sigstore https://readystack.dev/api/kit/flannelcniplugin/v1.9.1-flannel3-CE-ubuntu24.04-r4/files/ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r4.rebuild.json.sigstore
-python3 docs/rebuild-bundle/rebuild_bundle.py validate . --key ../cosign.pub --signature ../ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r4.rebuild.json.sigstore
+curl -fsSLo ../ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r5.rebuild.json.sigstore https://readystack.dev/api/kit/flannelcniplugin/v1.9.1-flannel3-CE-ubuntu24.04-r5/files/ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r5.rebuild.json.sigstore
+python3 docs/rebuild-bundle/rebuild_bundle.py validate . --key ../cosign.pub --signature ../ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r5.rebuild.json.sigstore
 ```
 
 `validate` needs Python 3 and cosign. Without building anything it checks the signature over `rebuild.json`, every file's checksum, the tree hash over every file's path, mode and content, each base image layout's digest and the builder archive. `verify`, with the same arguments, also rebuilds with the builder's network egress blocked and exits 0 only when the rebuilt digest is the published one (docs/REBUILD.md).

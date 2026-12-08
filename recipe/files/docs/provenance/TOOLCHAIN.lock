@@ -22,7 +22,7 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1166,
+  "chain_id": 1401,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -37,7 +37,7 @@
       "role": "offline_builder"
     },
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -70,9 +70,9 @@
     "go_version_required": "1.26.0",
     "ref": "v1.9.1-flannel3",
     "repo": "https://github.com/flannel-io/cni-plugin",
-    "source_date_epoch": 1795161042,
+    "source_date_epoch": 1796190668,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v1.9.1-flannel3-CE-ubuntu24.04-r4 was cut (2026-11-20T07:50:42Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit b380f201008e, dated 2026-08-07T08:23:26Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release v1.9.1-flannel3-CE-ubuntu24.04-r5 was cut (2026-12-02T05:51:08Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit b380f201008e, dated 2026-08-07T08:23:26Z (source.commit_epoch)."
   },
   "version": "v1.9.1-flannel3"
 }
