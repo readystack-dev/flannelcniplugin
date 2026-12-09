@@ -2,17 +2,15 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fflannelcniplugin-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/flannelcniplugin) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/flannelcniplugin)](https://hub.docker.com/r/readystack/flannelcniplugin) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/flannelcniplugin) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fflannelcniplugin-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/flannelcniplugin) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/flannelcniplugin)](https://hub.docker.com/r/readystack/flannelcniplugin)
 
 # flannel CNI plugin: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r5`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r6`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [v1.9.1-flannel3-CE-ubuntu24.04-r5](https://github.com/readystack-dev/flannelcniplugin/releases/tag/v1.9.1-flannel3-CE-ubuntu24.04-r5)
-- Image: [`docker.io/readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r5`](https://hub.docker.com/r/readystack/flannelcniplugin/tags), manifest digest `sha256:40b2bfb969a10387953eb726cddedaad0c2f177e2270097a9039ba5920fa5dac`
+- Release: [v1.9.1-flannel3-CE-ubuntu24.04-r6](https://github.com/readystack-dev/flannelcniplugin/releases/tag/v1.9.1-flannel3-CE-ubuntu24.04-r6)
+- Image: [`docker.io/readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r6`](https://hub.docker.com/r/readystack/flannelcniplugin/tags), manifest digest `sha256:f07396f58946b9a03d154976ddaf82980c6e6d88d49444b9c38e3a4a68691ae5`
 - Product page: https://readystack.dev/products/flannelcniplugin
-- Source and build recipe: https://readystack.dev/products/flannelcniplugin/recipe
-- Build trail: https://readystack.dev/products/flannelcniplugin/trail/v1.9.1-flannel3-CE-ubuntu24.04-r5
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=flannelcniplugin
 
 ## The image
@@ -29,23 +27,11 @@ A typical use: When the container runtime starts a pod on a node running flannel
 
 From the upstream project's own description: https://github.com/flannel-io/cni-plugin.
 
-## This release
-
-- Docker Scout policy grade at release: **A** (94%), graded 2026-12-08 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
-  - Docker Scout counts 14 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
-- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
-- Runs as a non-root user (`flannelcniplugin`).
-- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-12-03; the rebuilt image digest is the published one.
-- Base: Ubuntu 24.04.
-
-The current grade, measured again every day, is on https://readystack.dev/products/flannelcniplugin.
-
 flannel CNI plugin is distributed under its upstream licence (Apache-2.0); the kit contains upstream's source under that licence, and each vendored component under its own.
 
 ## Download
 
-From the [v1.9.1-flannel3-CE-ubuntu24.04-r5 release](https://github.com/readystack-dev/flannelcniplugin/releases/tag/v1.9.1-flannel3-CE-ubuntu24.04-r5): `ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r5.tar.gz` (434.2 MB), SHA-256 `41b98c5fef015616fbe68a4291e923956af094b7d31e6287d5eae686588c8a2c`.
+From the [v1.9.1-flannel3-CE-ubuntu24.04-r6 release](https://github.com/readystack-dev/flannelcniplugin/releases/tag/v1.9.1-flannel3-CE-ubuntu24.04-r6): `ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r6.tar.gz` (434.5 MB), SHA-256 `34ca777a2f3c796e8866f7772d6f436bb23476be0d99ea1e1e8ed40e6f6493fc`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +43,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r5.rebuild.json.sigstore ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r5.rebuild.json
+  --bundle ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r6.rebuild.json.sigstore ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r6.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r5.tar.gz
-cd v1.9.1-flannel3-CE-ubuntu24.04-r5
+tar -xpzf ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r6.tar.gz
+cd v1.9.1-flannel3-CE-ubuntu24.04-r6
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r5.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r6.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 

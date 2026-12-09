@@ -1,5 +1,11 @@
 {
-  "apt_refresh": [],
+  "apt_refresh": [
+    {
+      "min_version": "2.39-0ubuntu8.13",
+      "package": "libc6",
+      "reason": "CVE-2026-136270: libc6 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.13"
+    }
+  ],
   "binaries_from_component_images": [],
   "binaries_from_source": [
     {
@@ -22,18 +28,18 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1401,
+  "chain_id": 1517,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
     {
-      "digest": "sha256:dc40a13b61304647ed7e5d581d246b86413dfc29d63c6d018310feb93cd98fc0",
-      "ref": "golang:1.26.11-bookworm",
+      "digest": "sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff",
+      "ref": "golang:1.26.12-bookworm",
       "role": "builder"
     },
     {
-      "digest": "sha256:dc40a13b61304647ed7e5d581d246b86413dfc29d63c6d018310feb93cd98fc0",
-      "ref": "golang:1.26.11-bookworm",
+      "digest": "sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff",
+      "ref": "golang:1.26.12-bookworm",
       "role": "offline_builder"
     },
     {
@@ -63,16 +69,16 @@
       "GOOS": "linux",
       "GOTOOLCHAIN": "local"
     },
-    "builder_image": "golang:1.26.11-bookworm",
+    "builder_image": "golang:1.26.12-bookworm",
     "commit": "b380f201008e9bed159703846cf10d3c50b4f9ce",
     "commit_epoch": 1786091006,
     "go_module_root": "github.com/flannel-io/cni-plugin",
     "go_version_required": "1.26.0",
     "ref": "v1.9.1-flannel3",
     "repo": "https://github.com/flannel-io/cni-plugin",
-    "source_date_epoch": 1796190668,
+    "source_date_epoch": 1796786732,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v1.9.1-flannel3-CE-ubuntu24.04-r5 was cut (2026-12-02T05:51:08Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit b380f201008e, dated 2026-08-07T08:23:26Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release v1.9.1-flannel3-CE-ubuntu24.04-r6 was cut (2026-12-09T03:25:32Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit b380f201008e, dated 2026-08-07T08:23:26Z (source.commit_epoch)."
   },
   "version": "v1.9.1-flannel3"
 }

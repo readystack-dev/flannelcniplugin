@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:40b2bfb969a10387953eb726cddedaad0c2f177e2270097a9039ba5920fa5dac
-config_digest=sha256:f6ef2ac7e9137e0f0aaaf6b3280ed76136b83ac4e6c44502a0e310e2e865d5e1
-tag=readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r5
+image_manifest_digest=sha256:ddd7c6be30e08c628d3ba1cbbcda49cb92f03b7a2fb1098efcc7759572e07323
+config_digest=sha256:49e2ee86c9c6f60d781246bf6d2cb7dbb06833126b120862cae7e85dbfe0f46d
+tag=readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r6
 probe_port=80
 probe_path=/
 probe_timeout=180
