@@ -2,15 +2,17 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fflannelcniplugin-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/flannelcniplugin) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/flannelcniplugin)](https://hub.docker.com/r/readystack/flannelcniplugin)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fflannelcniplugin-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/flannelcniplugin) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/flannelcniplugin)](https://hub.docker.com/r/readystack/flannelcniplugin) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/flannelcniplugin) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
 
 # flannel CNI plugin: ReadyStack build kit
 
 The offline build kit for the Docker image `readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r6`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
 - Release: [v1.9.1-flannel3-CE-ubuntu24.04-r6](https://github.com/readystack-dev/flannelcniplugin/releases/tag/v1.9.1-flannel3-CE-ubuntu24.04-r6)
-- Image: [`docker.io/readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r6`](https://hub.docker.com/r/readystack/flannelcniplugin/tags), manifest digest `sha256:f07396f58946b9a03d154976ddaf82980c6e6d88d49444b9c38e3a4a68691ae5`
+- Image: [`docker.io/readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r6`](https://hub.docker.com/r/readystack/flannelcniplugin/tags), manifest digest `sha256:ddd7c6be30e08c628d3ba1cbbcda49cb92f03b7a2fb1098efcc7759572e07323`
 - Product page: https://readystack.dev/products/flannelcniplugin
+- Source and build recipe: https://readystack.dev/products/flannelcniplugin/recipe
+- Build trail: https://readystack.dev/products/flannelcniplugin/trail/v1.9.1-flannel3-CE-ubuntu24.04-r6
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=flannelcniplugin
 
 ## The image
@@ -26,6 +28,18 @@ The flannel CNI plugin connects each new pod to the flannel network: it reads th
 A typical use: When the container runtime starts a pod on a node running flannel, it calls the flannel CNI plugin. The plugin reads the node's flannel subnet settings and delegates to the bridge plugin, which gives the pod an address from that subnet, so new pods join the cluster network with no manual setup.
 
 From the upstream project's own description: https://github.com/flannel-io/cni-plugin.
+
+## This release
+
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-09 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+  - Docker Scout counts 14 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
+- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
+- Runs as a non-root user (`flannelcniplugin`).
+- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
+- Rebuilt from this kit with network egress blocked on 2026-12-09; the rebuilt image digest is the published one.
+- Base: Ubuntu 24.04.
+
+The current grade, measured again every day, is on https://readystack.dev/products/flannelcniplugin.
 
 flannel CNI plugin is distributed under its upstream licence (Apache-2.0); the kit contains upstream's source under that licence, and each vendored component under its own.
 
