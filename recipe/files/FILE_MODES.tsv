@@ -167,13 +167,13 @@
 644	vendored/chisel/debs/ca-certificates_20261130ubuntu0.24.04.1.deb
 644	vendored/chisel/debs/coreutils_9.4-3ubuntu6.3.deb
 644	vendored/chisel/debs/dash_0.5.12-6ubuntu5.deb
-644	vendored/chisel/debs/gcc-14-base_14.2.0-4ubuntu2~24.04.1.deb
+644	vendored/chisel/debs/gcc-14-base_14.2.0-4ubuntu2~24.04.2.deb
 644	vendored/chisel/debs/libacl1_2.3.2-1build1.1.deb
 644	vendored/chisel/debs/libattr1_1:2.5.2-1ubuntu0.1.deb
 644	vendored/chisel/debs/libc6_2.39-0ubuntu8.13.deb
 644	vendored/chisel/debs/libcap2_1:2.66-5ubuntu2.4.deb
 644	vendored/chisel/debs/libcrypt1_1:4.4.36-4build1.deb
-644	vendored/chisel/debs/libgcc-s1_14.2.0-4ubuntu2~24.04.1.deb
+644	vendored/chisel/debs/libgcc-s1_14.2.0-4ubuntu2~24.04.2.deb
 644	vendored/chisel/debs/libgmp10_2:6.3.0+dfsg-2ubuntu6.1.deb
 644	vendored/chisel/debs/libpcre2-8-0_10.42-4ubuntu2.2.deb
 644	vendored/chisel/debs/libselinux1_3.5-2ubuntu2.1.deb
