@@ -1,17 +1,17 @@
 {
   "schema": "kitforge.build_recipe.v1",
   "slug": "flannelcniplugin",
-  "image": "readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r7",
+  "image": "readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r8",
   "build_method": "source-rebuild-go",
   "source": {
     "repo": "https://github.com/flannel-io/cni-plugin",
     "ref": "v1.9.1-flannel3",
     "commit": "b380f201008e9bed159703846cf10d3c50b4f9ce",
-    "builder_image": "golang:1.26.12-bookworm",
+    "builder_image": "golang:1.27.5-bookworm",
     "go_module_root": "github.com/flannel-io/cni-plugin",
     "go_version_required": "1.26.0",
-    "source_date_epoch": 1797092472,
-    "source_date_epoch_provenance": "the time release v1.9.1-flannel3-CE-ubuntu24.04-r7 was cut (2026-12-12T16:21:12Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit b380f201008e, dated 2026-08-07T08:23:26Z (source.commit_epoch).",
+    "source_date_epoch": 1797396512,
+    "source_date_epoch_provenance": "the time release v1.9.1-flannel3-CE-ubuntu24.04-r8 was cut (2026-12-16T04:48:32Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit b380f201008e, dated 2026-08-07T08:23:26Z (source.commit_epoch).",
     "build_env": {
       "CGO_ENABLED": "1",
       "GOOS": "linux",

@@ -33,13 +33,13 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1617,
+  "chain_id": 1632,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
     {
-      "digest": "sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff",
-      "ref": "golang:1.26.12-bookworm",
+      "digest": "sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f",
+      "ref": "golang:1.27.5-bookworm",
       "role": "builder"
     },
     {
@@ -48,7 +48,7 @@
       "role": "offline_builder"
     },
     {
-      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
+      "digest": "sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -74,16 +74,16 @@
       "GOOS": "linux",
       "GOTOOLCHAIN": "local"
     },
-    "builder_image": "golang:1.26.12-bookworm",
+    "builder_image": "golang:1.27.5-bookworm",
     "commit": "b380f201008e9bed159703846cf10d3c50b4f9ce",
     "commit_epoch": 1786091006,
     "go_module_root": "github.com/flannel-io/cni-plugin",
     "go_version_required": "1.26.0",
     "ref": "v1.9.1-flannel3",
     "repo": "https://github.com/flannel-io/cni-plugin",
-    "source_date_epoch": 1797092472,
+    "source_date_epoch": 1797396512,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v1.9.1-flannel3-CE-ubuntu24.04-r7 was cut (2026-12-12T16:21:12Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit b380f201008e, dated 2026-08-07T08:23:26Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release v1.9.1-flannel3-CE-ubuntu24.04-r8 was cut (2026-12-16T04:48:32Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit b380f201008e, dated 2026-08-07T08:23:26Z (source.commit_epoch)."
   },
   "version": "v1.9.1-flannel3"
 }

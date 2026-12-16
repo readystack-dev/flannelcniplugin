@@ -1,11 +1,11 @@
 {
  "schema": "readystack.recipe.v1",
  "slug": "flannelcniplugin",
- "tag": "v1.9.1-flannel3-CE-ubuntu24.04-r7",
- "tarball": "ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r7.tar.gz",
- "tarball_sha256": "083a5dcd46135d680764275de9ffe24f32444509d52d92e24e1c61d0c681b786",
- "kit_root": "v1.9.1-flannel3-CE-ubuntu24.04-r7",
- "generated_at": "2026-12-12T17:10:55Z",
+ "tag": "v1.9.1-flannel3-CE-ubuntu24.04-r8",
+ "tarball": "ReadyStack-flannelcniplugin-v1.9.1-flannel3-CE-ubuntu24.04-r8.tar.gz",
+ "tarball_sha256": "f319f88194667e57e0966c05f11da0e93f4abff011c832f2e37d402604fcaab3",
+ "kit_root": "v1.9.1-flannel3-CE-ubuntu24.04-r8",
+ "generated_at": "2026-12-16T07:10:41Z",
  "generator": "KitForge release/recipe_publish.py",
  "dockerfile": "Dockerfile.offline.pinned",
  "build_script": "BUILD_OFFLINE.sh",
@@ -35,38 +35,39 @@
   ],
   "bases": [
    {
-    "ref": "golang:1.26.12-bookworm@sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff",
-    "image": "golang:1.26.12-bookworm",
-    "digest": "sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff"
+    "ref": "golang:1.27.5-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f",
+    "image": "golang:1.27.5-bookworm",
+    "digest": "sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f"
    },
    {
-    "ref": "ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
+    "ref": "ubuntu:24.04@sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb",
     "image": "ubuntu:24.04",
-    "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2"
+    "digest": "sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb"
    }
   ],
   "toolchain": {
    "buildkit": "moby/buildkit:v0.31.2",
    "buildkit_image_digest": "sha256:e0e67ea9c4bb07bdef683e29f70f3b623d1eb9c82274a9ec04e6bb0511449fb0",
    "builder_images": [
-    "golang:1.26.12-bookworm@sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff"
+    "golang:1.26.12-bookworm@sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff",
+    "golang:1.27.5-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f"
    ]
   },
   "build_method": "source-rebuild-go",
-  "source_date_epoch": 1797092472,
-  "source_date_epoch_utc": "2026-12-12T16:21:12Z",
+  "source_date_epoch": 1797396512,
+  "source_date_epoch_utc": "2026-12-16T04:48:32Z",
   "target": {
-   "image_manifest_digest": "sha256:a4b60f30d0ceb5c6dfde8087c9b8123bd736f72210f29bbe680a9630997ed6c0",
-   "config_digest": "sha256:c412821e269066dfef82413b1262e2d7f2ae3d83dae66d19606d964924a4b057",
-   "image": "readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r7"
+   "image_manifest_digest": "sha256:16bd37ca7441dd4ad88c069e5d69d6cd70f5664d218ceb61cfc65693217d6e61",
+   "config_digest": "sha256:2f53a36b986fc465cec82adce214dfa1c854c41ba1dd3f4fc21db6bf0ef4bdfc",
+   "image": "readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r8"
   },
   "checksummed_files": 1665
  },
  "files": [
   {
    "path": "BASES.tsv",
-   "size": 264,
-   "sha256": "2371f7036eee6bbd8207cfc8ada7143b2cf2b4f4cba88de3503854778620c1c9",
+   "size": 262,
+   "sha256": "084352a67a5fa83b9bf311b5205d2950b17a47e51a2264158dbef0e09f8a08b0",
    "lines": 2,
    "public": "full"
   },
@@ -80,8 +81,8 @@
   },
   {
    "path": "CHECKSUMS.sha256",
-   "size": 250445,
-   "sha256": "9989c340ed1ee0c384cf347ab3ca3dea59baba5867b0902effcb1454a7eaf8a0",
+   "size": 250434,
+   "sha256": "8ddc0213c4f7d6d9fe8a347e11a1963b536be1bbfe84ebd559da3a68f969a73e",
    "lines": 1665,
    "public": "account"
   },
@@ -94,65 +95,65 @@
   },
   {
    "path": "Dockerfile",
-   "size": 4308,
-   "sha256": "bd0051ac7e06dc9623caba441175fcf4e709de1b25f6732f8c05bd7710a1c5db",
+   "size": 4306,
+   "sha256": "8462068632c7f2e8ec8747ab0cd82b4750477ff3adc93e416d1ed7b701569ad0",
    "lines": 52,
    "public": "account"
   },
   {
    "path": "Dockerfile.offline",
-   "size": 4308,
-   "sha256": "bd0051ac7e06dc9623caba441175fcf4e709de1b25f6732f8c05bd7710a1c5db",
+   "size": 4306,
+   "sha256": "8462068632c7f2e8ec8747ab0cd82b4750477ff3adc93e416d1ed7b701569ad0",
    "lines": 52,
    "public": "account"
   },
   {
    "path": "Dockerfile.offline.pinned",
-   "size": 4308,
-   "sha256": "bd0051ac7e06dc9623caba441175fcf4e709de1b25f6732f8c05bd7710a1c5db",
+   "size": 4306,
+   "sha256": "8462068632c7f2e8ec8747ab0cd82b4750477ff3adc93e416d1ed7b701569ad0",
    "lines": 52,
    "public": "preview",
    "preview_lines": 24
   },
   {
    "path": "Dockerfile.vendor",
-   "size": 5565,
-   "sha256": "e8550edcf06ddcb5a1119977b844e5441390fbd0a6672e79bd20022d7b63e40f",
+   "size": 5564,
+   "sha256": "5513feef78c5b1729bdca014b45c38174ceeb570b7169d92da88dba9d5f05db7",
    "lines": 46,
    "public": "account"
   },
   {
    "path": "FILE_MODES.tsv",
-   "size": 165912,
-   "sha256": "46249cfdebf229ef1c566594d93801383a1aaa0c373ccd8383c6e52794fa18ee",
-   "lines": 1972,
+   "size": 165906,
+   "sha256": "eae94c1faac747607a68dcb0d9e14885c317d9978bca3c0f5586add7d8f9abd6",
+   "lines": 1973,
    "public": "account"
   },
   {
    "path": "MANIFEST.txt",
-   "size": 137255,
-   "sha256": "89464990c094d1b6217e3a36ecc0d9df13bca89f5cd74dd016ba77f326ec3116",
+   "size": 137244,
+   "sha256": "fbe9238ded5f416d2fafd7c8cc5c59c0068e8246a8a20d8367b5f7b9c0f3196d",
    "lines": 1667,
    "public": "account"
   },
   {
    "path": "README.md",
    "size": 3625,
-   "sha256": "2268582795fe5b6b6232bd2b69f4d1bc4544254e82f0d9bdfc46f60372ecb2c2",
+   "sha256": "436ea9d9d5eddf2d867fb2f861b0458a6d63ff62dab0e3e32995ff157d48f34d",
    "lines": 41,
    "public": "account"
   },
   {
    "path": "SOURCE_DATE_EPOCH.txt",
    "size": 11,
-   "sha256": "b30a28c2aa6c79a2d8dee07ef1de95f085ec57aa608550f81da12a9205ddfff1",
+   "sha256": "727d8486429a5ac13887f37a706f7db862f6aab0477b7809e247446f04e6b271",
    "lines": 1,
    "public": "full"
   },
   {
    "path": "TARGET_DIGEST.txt",
    "size": 423,
-   "sha256": "7345ae5169c8ede89a0cf3af31950b31fe97b64da05f3ca999770323a823f41c",
+   "sha256": "fa7ca359f26a069440d4fb030c815e0308fc89dd6ad952c4730b672a688ae288",
    "lines": 10,
    "public": "full"
   },
@@ -166,21 +167,21 @@
   {
    "path": "docs/PROVENANCE.md",
    "size": 2740,
-   "sha256": "e1e41634e92bb347211fb2bb6c55b442b04f3785ca7d206fb1c51088cbe6272b",
+   "sha256": "8f079161a9adba648b7e07c88ef1c9b8d525844f3b11e23dfaac82992501fad3",
    "lines": 36,
    "public": "account"
   },
   {
    "path": "docs/REBUILD.md",
-   "size": 6572,
-   "sha256": "a6fd05b6a977482c2c9d2b98230fea2f347110fdc1dfcdaab3b492eea73483de",
+   "size": 6571,
+   "sha256": "b751063f00232d893d7b15cee89ceb9db897eb2e5098c7705e6bc4b440d28998",
    "lines": 62,
    "public": "account"
   },
   {
    "path": "docs/VERIFY.md",
    "size": 2129,
-   "sha256": "72d57cdf3e64ee703d128be090af75672fe6fc5ad2a7cc8028d710cd4d1d3767",
+   "sha256": "b70407e0b15e481b5864fad69ffcc3cf8e02baf190601e082ce5502037b2fb7c",
    "lines": 34,
    "public": "account"
   },
@@ -193,8 +194,8 @@
   },
   {
    "path": "docs/provenance/BUILD_RECIPE.json",
-   "size": 2868,
-   "sha256": "ebc6e804113c7b007e7eb9af247d56953d128c056ec757d0775d30a625575dc9",
+   "size": 2870,
+   "sha256": "12f045a0ae6cee53c0c6dec0b02333380795e4d1ce3b76297b004dcc3165154c",
    "lines": 77,
    "public": "account"
   },
@@ -228,15 +229,15 @@
   },
   {
    "path": "docs/provenance/TOOLCHAIN.lock",
-   "size": 2845,
-   "sha256": "48d0ff49fc9a311410a84c48e17ba4b140f0334733605421086c9d949bfee490",
+   "size": 2846,
+   "sha256": "29e61b98265f96a10fde59cc4a4541bbe1d6aa0ea09c604d5043312db283633a",
    "lines": 89,
    "public": "account"
   },
   {
    "path": "rebuild.json",
-   "size": 1506,
-   "sha256": "f076d17e121c87c9edac5e944dc2c94ccdc657a4087b036317963d84ca76bacd",
+   "size": 1504,
+   "sha256": "44491cede5dd153e013839619a0fa5e938bd106022cef1e14f190c9edab518a0",
    "lines": 41,
    "public": "account"
   },
@@ -266,11 +267,11 @@
  "kit_adds": {
   "bases": {
    "files": 16,
-   "bytes": 326928283
+   "bytes": 330704198
   },
   "docs": {
    "files": 84,
-   "bytes": 1227176
+   "bytes": 1231021
   },
   "toolchain": {
    "files": 1,
