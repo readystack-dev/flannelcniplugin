@@ -13,7 +13,6 @@
 664	SOURCE_DATE_EPOCH.txt
 664	TARGET_DIGEST.txt
 755	VERIFY_OFFLINE.sh
-775	apt
 775	bases
 775	bases/golang_1.27.5-bookworm_d4287285014a.oci
 775	bases/golang_1.27.5-bookworm_d4287285014a.oci/blobs
@@ -171,7 +170,7 @@
 644	vendored/chisel/debs/gcc-14-base_14.2.0-4ubuntu2~24.04.2.deb
 644	vendored/chisel/debs/libacl1_2.3.2-1build1.1.deb
 644	vendored/chisel/debs/libattr1_1:2.5.2-1ubuntu0.1.deb
-644	vendored/chisel/debs/libc6_2.39-0ubuntu8.13.deb
+644	vendored/chisel/debs/libc6_2.39-0ubuntu8.14.deb
 644	vendored/chisel/debs/libcap2_1:2.66-5ubuntu2.4.deb
 644	vendored/chisel/debs/libcrypt1_1:4.4.36-4build1.deb
 644	vendored/chisel/debs/libgcc-s1_14.2.0-4ubuntu2~24.04.2.deb

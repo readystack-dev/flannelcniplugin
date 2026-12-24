@@ -21,8 +21,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1797396512,
-    "tree_hash": "sha256:7f03f7ceea8890d03e47a82e2556e2acddb9b80a982dbe5b2fb37a0abe44b961"
+    "source_date_epoch": 1798106670,
+    "tree_hash": "sha256:eb0eb211f260daa7bc5dbfe4dae2d40ecc5d34f19f243b59186f31872367300d"
   },
   "probe": {
     "oneshot": {
@@ -34,8 +34,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:2f53a36b986fc465cec82adce214dfa1c854c41ba1dd3f4fc21db6bf0ef4bdfc",
-    "image_manifest_digest": "sha256:16bd37ca7441dd4ad88c069e5d69d6cd70f5664d218ceb61cfc65693217d6e61",
-    "name": "docker.io/readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r8"
+    "config_digest": "sha256:8d9a377b3387319de5c693d4c1360fa4a85bec2a4d0a26cb3d02d3c40daf3138",
+    "image_manifest_digest": "sha256:08e357713779789d03f1095c339034dfc57eae57b6d11bd993d07e18532fe792",
+    "name": "docker.io/readystack/flannelcniplugin:v1.9.1-flannel3-CE-ubuntu24.04-r9"
   }
 }
